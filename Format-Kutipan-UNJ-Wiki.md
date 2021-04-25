@@ -11,6 +11,9 @@
 **Hmm, kayaknya bagus tuh, cara pasangnya gimana?**
 > Silakan lihat di laman [Instalasi](https://github.com/mwhd96/FormatKutipan-UNJ/wiki/Format-Kutipan-UNJ-Wiki#Instalasi).
 
+**Kalau cara pakai Mendeley-nya gimana?**
+>Menyusul.
+
 # Instalasi
 1. Pastikan Mendeley sudah terinstal di komputer/laptop anda. Jika belum, silakan download di [link ini](https://www.mendeley.com/download-desktop-new/)
 2. Buka halaman [releases](https://github.com/mwhd96/FormatKutipan-UNJ/releases), klik assets > unj-fakultas-teknik.zip untuk mendownload file csl
