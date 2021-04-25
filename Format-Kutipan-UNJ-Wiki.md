@@ -6,6 +6,7 @@
 Untuk windows 64 bit `C:\Program Files (x86)\Mendeley Desktop\citationStyles-1.0`
 
 Untuk windows 32 bit `C:\Program Files \Mendeley Desktop\citationStyles-1.0`
+
 4. Buka Mendeley Desktop
 5. Klik View> Citation Style> UNJ Citation Based on APA and APSA
 6. Selesai dan silakan refresh dokumen anda
