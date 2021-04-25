@@ -9,7 +9,7 @@
 >Menyusul.
 
 **Hmm, kayaknya bagus tuh, cara pasangnya gimana?**
-> Silakan lihat di laman [Instalasi](https://github.com/mwhd96/FormatKutipan-UNJ/wiki/Format-Kutipan-UNJ-Wiki#Instalasi)
+> Silakan lihat di laman [Instalasi](https://github.com/mwhd96/FormatKutipan-UNJ/wiki/Format-Kutipan-UNJ-Wiki#Instalasi).
 
 # Instalasi
 1. Pastikan Mendeley sudah terinstal di komputer/laptop anda. Jika belum, silakan download di [link ini](https://www.mendeley.com/download-desktop-new/)
