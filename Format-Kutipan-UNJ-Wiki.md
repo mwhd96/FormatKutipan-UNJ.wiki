@@ -1,6 +1,6 @@
 # Frequently Asked Question
 **Ini tuh apa sih?**
->FormatKutipan-UNJ berguna untuk membuat kutipan dan daftar pustaka di MS Word sesuai dengan aturan penulisan pada buku panduan skripsi dan non-skripsi Fakultas Teknik. FormatKutipan-UNJ memerlukan Mendeley untuk dapat bekerja.
+>FormatKutipan-UNJ berguna untuk membuat kutipan dan daftar pustaka di MS Word sesuai dengan aturan penulisan pada buku panduan skripsi dan non-skripsi Fakultas Teknik. FormatKutipan-UNJ merupakan file _Citation Style_/CSL dan memerlukan Mendeley untuk dapat bekerja.
 
 **Mendeley apa lagi tuh?**
 >Mendeley adalah program untuk menyimpan daftar sumber yang akan dikutip untuk skripsi. Mendeley terintegrasi dengan MS Word untuk membuat kutipan dan membuat daftar pustaka secara otomatis berdasarkan sumber yang telah dikutip sebelumnya. Format pengutipan Mendeley beragam, mulai dari APA, APSA, MLA, dll.
