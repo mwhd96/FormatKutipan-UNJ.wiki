@@ -9,10 +9,13 @@
 >Menyusul.
 
 **Hmm, kayaknya bagus tuh, cara pasangnya gimana?**
-> Silakan lihat di laman [Instalasi](https://github.com/mwhd96/FormatKutipan-UNJ/wiki/Format-Kutipan-UNJ-Wiki#Instalasi).
+>Silakan lihat di laman [Instalasi](https://github.com/mwhd96/FormatKutipan-UNJ/wiki/Format-Kutipan-UNJ-Wiki#Instalasi).
 
 **Kalau cara pakai Mendeley-nya gimana?**
 >Menyusul.
+
+**Kok kata Bahasa Inggris yang ada di judul tidak diberi huruf miring?**
+>Baik Mendeley maupun file CSL tidak dapat mendeteksi kata-kata berbahasa Inggris, sehingga perlu dilakukan penyuntingan manual dengan mem-blok teks/kata-kata Bahasa Inggris dan mengubahnya menjadi huruf miring
 
 # Instalasi
 1. Pastikan Mendeley sudah terinstal di komputer/laptop anda. Jika belum, silakan download di [link ini](https://www.mendeley.com/download-desktop-new/)
