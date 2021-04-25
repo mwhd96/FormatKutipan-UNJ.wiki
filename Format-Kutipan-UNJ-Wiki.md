@@ -4,6 +4,10 @@
 
 **Mendeley apa lagi tuh?**
 >Mendeley adalah program untuk menyimpan daftar sumber yang akan dikutip untuk skripsi. Mendeley terintegrasi dengan MS Word untuk membuat kutipan dan membuat daftar pustaka secara otomatis berdasarkan sumber yang telah dikutip sebelumnya. Format pengutipan Mendeley beragam, mulai dari APA, APSA, MLA, dll. Untuk memasang FormatKutipan-UNJ dapat dilihat pada bagian [Instalasi](https://github.com/mwhd96/FormatKutipan-UNJ/wiki/Format-Kutipan-UNJ-Wiki#Instalasi)
+
+**Gak paham, ada video/animasinya gak biar lebih jelas**
+>Menyusul
+
 # Instalasi
 1. Pastikan Mendeley sudah terinstal di komputer/laptop anda. Jika belum, silakan download di [link ini](https://www.mendeley.com/download-desktop-new/)
 2. Buka halaman [releases](https://github.com/mwhd96/FormatKutipan-UNJ/releases), klik assets > unj-fakultas-teknik.zip untuk mendownload file csl
