@@ -1,11 +1,14 @@
-# Menambahkan sumber referensi
+## Menambahkan sumber referensi
 Menyusul.
-# Membuat kutipan pada teks
-## Kutipan di akhir kalimat
+## Membuat kutipan pada teks
+**Kutipan di akhir kalimat**
+
 Menyusul.
-## Kutipan di awal kalimat
+
+**Kutipan di awal kalimat**
+
 Menyusul.
-# Membuat Daftar Pustaka
+## Membuat Daftar Pustaka
 Menyusul.
-# Mengubah "et-al" menjadi "dkk"
+## Mengubah "et-al" menjadi "dkk"
 Menyusul.
